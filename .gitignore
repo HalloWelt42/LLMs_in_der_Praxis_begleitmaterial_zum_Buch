@@ -1,0 +1,131 @@
+# =====================================================================
+# Repo-Inhalt: ausschliesslich code-beispiele/
+# Alles andere (Buch-Quellen, Build-Skripte, IDE-Kram) bleibt lokal.
+# =====================================================================
+
+# ---------------------------------------------------------------------
+# Komplettes Buch-Projekt (Skript, LaTeX, Cover, Output)
+# ---------------------------------------------------------------------
+buch-projekt/
+
+# ---------------------------------------------------------------------
+# IDE / Editor
+# ---------------------------------------------------------------------
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+
+# ---------------------------------------------------------------------
+# Betriebssystem
+# ---------------------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ---------------------------------------------------------------------
+# Python (in code-beispielen koennen Caches/venvs entstehen)
+# ---------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.local
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------------
+# Node / JavaScript (falls in Beispielen verwendet)
+# ---------------------------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.next/
+.nuxt/
+.cache/
+
+# ---------------------------------------------------------------------
+# Modelle, Embeddings, lokale Datenbanken (oft gross, nicht ins Repo)
+# ---------------------------------------------------------------------
+*.gguf
+*.safetensors
+*.bin
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.npy
+*.npz
+*.faiss
+*.index
+*.sqlite
+*.sqlite3
+*.db
+*.duckdb
+chroma_db/
+chromadb/
+qdrant_storage/
+lancedb/
+data/
+datasets/
+models/
+checkpoints/
+
+# ---------------------------------------------------------------------
+# Logs, temporaere Dateien, Output
+# ---------------------------------------------------------------------
+*.log
+logs/
+output/
+out/
+tmp/
+temp/
+*.tmp
+
+# ---------------------------------------------------------------------
+# LaTeX-Hilfsdateien (falls doch mal welche entstehen)
+# ---------------------------------------------------------------------
+*.aux
+*.log
+*.toc
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.lof
+*.lot
+*.bbl
+*.blg
+
+# ---------------------------------------------------------------------
+# Geheimnisse / API-Schluessel
+# ---------------------------------------------------------------------
+*.key
+*.pem
+secrets/
+credentials.json
+.api_keys

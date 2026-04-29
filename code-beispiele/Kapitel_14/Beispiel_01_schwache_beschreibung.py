@@ -25,7 +25,7 @@ def main() -> None:
     print("=" * 60)
     print()
     print("Probleme:")
-    print("  - Keine Type-Hints  -> Modell weiss nicht, ob Zahl oder String.")
+    print("  - Keine Type-Hints  -> Modell weiß nicht, ob Zahl oder String.")
     print("  - 'Rechnet Währungen um.' ist als description zu vage:")
     print("    Wann genau soll das Tool aufgerufen werden?")
     print("    Welche Währungs-Codes werden unterstützt?")
